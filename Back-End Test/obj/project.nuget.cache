@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "qi3pDG3TQBs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Battomi\\source\\repos\\Back-End Test\\Back-End Test\\Back-End Test.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Battomi\\.nuget\\packages\\cake.core\\6.2.0\\cake.core.6.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

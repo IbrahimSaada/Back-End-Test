@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Back-End Test/1.0.0": {
+        "dependencies": {
+          "Cake.Core": "6.2.0"
+        },
+        "runtime": {
+          "Back-End Test.dll": {}
+        }
+      },
+      "Cake.Core/6.2.0": {
+        "runtime": {
+          "lib/net8.0/Cake.Core.dll": {
+            "assemblyVersion": "6.2.0.0",
+            "fileVersion": "6.2.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Back-End Test/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Cake.Core/6.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-t/yQZoSj6WLUS9hbCi68ZhrdxV9ubbxlnOEGcQCWHa4JH1tdedgzhib3li7R3JIGo8NaSyn9qrNNd0mjsWDjcA==",
+      "path": "cake.core/6.2.0",
+      "hashPath": "cake.core.6.2.0.nupkg.sha512"
+    }
+  }
+}

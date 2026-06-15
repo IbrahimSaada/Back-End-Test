@@ -1,0 +1,17 @@
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.AssemblyInfoInputs.cache
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.AssemblyInfo.cs
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.csproj.CoreCompileInputs.cache
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Back-End Test.deps.json
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Back-End Test.dll
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Back-End Test.pdb
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.dll
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\refint\Back-End Test.dll
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.pdb
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\ref\Back-End Test.dll
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Back-End Test.exe
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Back-End Test.runtimeconfig.json
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.genruntimeconfig.cache
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\bin\Debug\net8.0\Cake.Core.dll
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End Test.csproj.AssemblyReference.cache
+C:\Users\Battomi\source\repos\Back-End Test\Back-End Test\obj\Debug\net8.0\Back-End.E3576995.Up2Date
